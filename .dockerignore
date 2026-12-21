@@ -1,0 +1,6 @@
+xrdp-offline-bundle/
+docker-compose.yml
+tests/run-test.sh
+.git
+.gitignore
+*.md
